@@ -97,7 +97,7 @@ export const translations = Object.freeze({
     inventory: 'INVENTARIS',
     coins: 'Koin',
     changelog: 'Catatan Rilis',
-    credits: 'GitHub / Portofolio',
+    credits: 'GitHub ',
     helpTitle: 'Cara Bermain',
     helpBody: [
       'Klik di dalam arena untuk mengunci kursor dan arahkan pandangan 3D (mouse tidak terbalik).',

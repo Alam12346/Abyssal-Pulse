@@ -68,7 +68,7 @@ export class LobbyUI {
       </section>
       <div class="lobby-bottom-left">
         <button type="button" class="pill-btn" data-action="changelog">${t.changelog}</button>
-        <a class="pill-link" href="https://github.com/Alam12346/Abyssal-Pulse" target="_blank" rel="noreferrer">${t.credits}</a>
+        <a class="pill-link" href="https://github.com/Alam12346" target="_blank" rel="noreferrer">${t.credits}</a>
       </div>
     `;
 
