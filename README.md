@@ -3,7 +3,7 @@
 **3D Bioluminescent Deep-Sea Arena Survival Game** built with Vanilla JS, Three.js, Vite, and Web Audio API — 100% static with zero external assets and zero backend.
 
 ## Play Now
-- **Live Demo (GitHub Pages):** https://alam12346.github.io/Abyssal-Pulse/
+- **Live Demo (GitHub Pages):** https://alam12346.github.io/Abyssal-pulse/
 
 *(Start instantly with **30 demo coins** stored in `sessionStorage` — closing the tab resets session progress.)*
 

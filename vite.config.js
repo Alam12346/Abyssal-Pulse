@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-  base: '/Abyssal-Pulse/',
+  base: '/Abyssal-pulse/',
 });
